@@ -7,6 +7,7 @@ Lee 'reporte_datos.json' y genera un archivo HTML moderno, interactivo y con tod
 
 import json
 import os
+import base64
 
 # Rutas de archivos
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -20,6 +21,13 @@ def cargar_datos():
         return json.load(f)
 
 def generar_html(data):
+    # Intentar leer el código QR para embeberlo en base64
+    qr_base64 = ""
+    qr_path = os.path.join(BASE_DIR, "codigo_qr.png")
+    if os.path.exists(qr_path):
+        with open(qr_path, "rb") as qr_file:
+            qr_base64 = base64.b64encode(qr_file.read()).decode("utf-8")
+
     # Formatear números en Python para los KPI iniciales
     total_ventas = f"{data['resumen']['total_ventas']:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
     total_transacciones = data['resumen']['total_transacciones']
@@ -666,15 +674,30 @@ def generar_html(data):
                 <p>GDG Santa Cruz 2026 • Inteligencia de Datos al Vivo</p>
             </div>
         </div>
-        <div>
-            <span class="badge-live">
-                <span class="pulse-dot"></span>
-                LIVE DEMO SANTA CRUZ
-            </span>
-            <span class="header-meta">
-                <i data-lucide="calendar" style="width: 12px; height: 12px; display: inline-block; vertical-align: middle; margin-right: 3px;"></i>
-                Último análisis: {fecha_analisis}
-            </span>
+        <div style="display: flex; align-items: center; gap: 1.5rem;">
+            <!-- QR Embebido en Base64 -->
+            <div id="qr-container" style="display: flex; align-items: center; gap: 0.75rem; background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 0.35rem 0.75rem; border-radius: 12px;">
+                <img src="data:image/png;base64,{qr_base64}" alt="Código QR" style="width: 48px; height: 48px; border-radius: 4px; border: 1px solid var(--camba-green-border);" />
+                <div style="text-align: left;">
+                    <p style="font-size: 0.7rem; font-weight: 700; color: var(--camba-green); display: flex; align-items: center; gap: 0.25rem; margin-bottom: 0.1rem;">
+                        <i data-lucide="github" style="width: 12px; height: 12px;"></i>
+                        ¡REPOSITORIO!
+                    </p>
+                    <p style="font-size: 0.62rem; color: var(--text-secondary); max-width: 110px; line-height: 1.2;">Escanea para descargar el código al tiro</p>
+                </div>
+            </div>
+            <div style="text-align: right; display: flex; flex-direction: column; gap: 0.25rem;">
+                <div>
+                    <span class="badge-live" style="margin-right: 0;">
+                        <span class="pulse-dot"></span>
+                        LIVE DEMO SANTA CRUZ
+                    </span>
+                </div>
+                <span class="header-meta">
+                    <i data-lucide="calendar" style="width: 12px; height: 12px; display: inline-block; vertical-align: middle; margin-right: 3px;"></i>
+                    Último análisis: {fecha_analisis}
+                </span>
+            </div>
         </div>
     </header>
 
