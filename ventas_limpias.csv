@@ -1,0 +1,501 @@
+id_transaccion,fecha,sucursal,categoria,producto,cantidad,precio_unitario,total,metodo_pago
+TXN-00285,2026-04-13,El Alto,Celulares,Smartphone Galaxy S,1,5702.22,5702.22,QR
+TXN-00121,2026-01-07,Santa Cruz,Accesorios,Powerbank 20000mAh,1,293.33,293.33,QR
+TXN-00471,2026-05-16,Sucre,Accesorios,Teclado Mecánico,2,606.06,1212.12,Tarjeta
+TXN-00203,2026-03-25,Cochabamba,Computación,Laptop Air 13,1,6302.26,6302.26,Tarjeta
+TXN-00049,2026-02-06,Tarija,Accesorios,Teclado Mecánico,4,784.72,3138.88,Transferencia
+TXN-00260,2026-01-23,La Paz,Celulares,Smartphone Xiaomi Redmi,1,1881.66,1881.66,QR
+TXN-00238,2026-01-07,Oruro,Accesorios,Cargador USB-C,2,209.05,418.1,QR
+TXN-00205,2026-03-10,Santa Cruz,Computación,Monitor 4K 27,1,2979.27,2979.27,QR
+TXN-00218,2026-04-26,Cochabamba,Computación,Disco Ssd 1Tb,4,721.6,2886.4,QR
+TXN-00004,2026-05-04,La Paz,Accesorios,Cargador USB-C,1,131.68,131.68,QR
+TXN-00380,2026-04-06,Sucre,Accesorios,Funda Protectora,2,116.26,232.52,Tarjeta
+TXN-00058,2026-02-28,Santa Cruz,Accesorios,Powerbank 20000mAh,1,339.42,339.42,Efectivo
+TXN-00241,2026-03-22,Sucre,Accesorios,Funda Protectora,2,166.55,333.1,Efectivo
+TXN-00168,2026-04-26,La Paz,Otros,Webcam HD,1,275.43,275.43,Tarjeta
+TXN-00178,2026-03-10,Santa Cruz,Audio,Parlante Bluetooth,1,732.97,732.97,Efectivo
+TXN-00493,2026-05-15,Cochabamba,Otros,Tablet 10,2,2878.29,5756.58,QR
+TXN-00119,2026-02-27,Cochabamba,Accesorios,Funda Protectora,1,46.71,46.71,Efectivo
+TXN-00036,2026-01-29,La Paz,Computación,Laptop Air 13,1,5947.86,5947.86,QR
+TXN-00403,2026-04-12,Potosí,Otros,Tablet 10,2,2577.16,5154.32,Transferencia
+TXN-00188,2026-03-25,Cochabamba,Accesorios,Mouse Gamer,3,213.14,639.42,QR
+TXN-00226,2026-05-17,Santa Cruz,Otros,Webcam HD,1,428.56,428.56,Transferencia
+TXN-00183,2026-03-31,Santa Cruz,Celulares,Smartphone Galaxy S,1,6864.37,6864.37,QR
+TXN-00044,2026-01-14,El Alto,Accesorios,Mouse Gamer,3,431.6,1294.8,QR
+TXN-00364,2026-05-15,La Paz,Accesorios,Mouse Gamer,2,278.67,557.34,QR
+TXN-00041,2026-05-17,Santa Cruz,Celulares,Smartphone Galaxy A,2,2293.27,4586.54,QR
+TXN-00414,2026-01-24,La Paz,Computación,Monitor 4K 27,1,3262.55,3262.55,Tarjeta
+TXN-00430,2026-01-27,La Paz,Computación,Monitor 4K 27,1,3174.3,3174.3,QR
+TXN-00034,2026-04-02,Santa Cruz,Accesorios,Powerbank 20000mAh,1,232.25,232.25,Efectivo
+TXN-00490,2026-05-21,Santa Cruz,Celulares,Smartphone Galaxy A,2,2643.94,5287.88,Efectivo
+TXN-00225,2026-03-15,Cochabamba,Computación,Laptop Pro 15,1,8718.42,8718.42,Efectivo
+TXN-00084,2026-05-07,Oruro,Accesorios,Teclado Mecánico,1,870.33,870.33,QR
+TXN-00319,2026-02-11,El Alto,Computación,Monitor 4K 27,1,2852.89,2852.89,Transferencia
+TXN-00416,2026-04-08,Potosí,Computación,Disco Ssd 1Tb,2,1018.09,2036.18,Efectivo
+TXN-00484,2026-05-28,La Paz,Accesorios,Mouse Gamer,2,407.19,814.38,Efectivo
+TXN-00411,2026-05-09,Sucre,Audio,Parlante Bluetooth,1,380.18,380.18,QR
+TXN-00334,2026-01-06,Santa Cruz,Otros,Tablet 10,1,3796.69,3796.69,Tarjeta
+TXN-00070,2026-05-17,Santa Cruz,Accesorios,Cargador USB-C,2,127.09,254.18,Efectivo
+TXN-00395,2026-03-10,El Alto,Audio,Parlante Bluetooth,1,763.57,763.57,Efectivo
+TXN-00190,2026-02-09,Cochabamba,Wearables,Smartwatch,1,935.36,935.36,Efectivo
+TXN-00428,2026-02-15,El Alto,Computación,Laptop Air 13,1,5794.0,5794.0,Tarjeta
+TXN-00018,2026-02-21,Santa Cruz,Celulares,Smartphone Galaxy A,2,3086.42,6172.84,Efectivo
+TXN-00489,2026-05-03,Santa Cruz,Audio,Parlante Bluetooth,1,782.59,782.59,Efectivo
+TXN-00042,2026-01-04,Sucre,Computación,Laptop Pro 15,2,8392.13,16784.26,Efectivo
+TXN-00127,2026-05-11,Cochabamba,Accesorios,Funda Protectora,1,165.6,165.6,Efectivo
+TXN-00301,2026-03-24,Potosí,Computación,Monitor 4K 27,2,3083.03,6166.06,Tarjeta
+TXN-00356,2026-04-21,El Alto,Computación,Laptop Air 13,1,5082.78,5082.78,QR
+TXN-00135,2026-04-15,Cochabamba,Celulares,Smartphone Xiaomi Redmi,1,2099.79,2099.79,QR
+TXN-00224,2026-03-25,Santa Cruz,Otros,Tablet 10,1,3881.91,3881.91,Efectivo
+TXN-00180,2026-03-01,El Alto,Computación,Laptop Pro 15,1,7129.36,7129.36,Efectivo
+TXN-00153,2026-03-08,Oruro,Accesorios,Mouse Gamer,1,367.08,367.08,Efectivo
+TXN-00052,2026-02-26,Tarija,Wearables,Smartwatch,1,1870.73,1870.73,Efectivo
+TXN-00086,2026-04-03,Sucre,Accesorios,Funda Protectora,2,50.13,100.26,QR
+TXN-00185,2026-05-08,Santa Cruz,Computación,Laptop Air 13,2,4933.7,9867.4,QR
+TXN-00350,2026-05-07,El Alto,Accesorios,Funda Protectora,1,143.23,143.23,Efectivo
+TXN-00269,2026-03-18,Potosí,Accesorios,Teclado Mecánico,4,583.49,2333.96,QR
+TXN-00250,2026-05-11,Santa Cruz,Computación,Monitor 4K 27,1,2542.25,2542.25,QR
+TXN-00216,2026-04-21,Cochabamba,Accesorios,Mouse Gamer,1,411.01,411.01,Efectivo
+TXN-00020,2026-05-08,Santa Cruz,Accesorios,Mouse Gamer,5,268.89,1344.45,Efectivo
+TXN-00461,2026-02-13,El Alto,Wearables,Smartwatch,1,2039.58,2039.58,Efectivo
+TXN-00157,2026-05-26,Santa Cruz,Wearables,Smartwatch,1,1866.32,1866.32,QR
+TXN-00303,2026-05-08,La Paz,Accesorios,Funda Protectora,4,121.87,487.48,QR
+TXN-00494,2026-01-17,Santa Cruz,Celulares,Smartphone Galaxy A,1,2971.6,2971.6,QR
+TXN-00110,2026-03-11,Santa Cruz,Otros,Tablet 10,1,2468.93,2468.93,QR
+TXN-00134,2026-01-28,Santa Cruz,Computación,Monitor 4K 27,1,3130.28,3130.28,QR
+TXN-00088,2026-04-20,Santa Cruz,Otros,Webcam HD,2,306.93,613.86,Efectivo
+TXN-00142,2026-05-02,La Paz,Accesorios,Powerbank 20000mAh,1,330.59,330.59,Efectivo
+TXN-00145,2026-03-03,Potosí,Otros,Tablet 10,1,4127.83,4127.83,Efectivo
+TXN-00130,2026-02-23,Tarija,Accesorios,Powerbank 20000mAh,1,386.24,386.24,Tarjeta
+TXN-00466,2026-01-07,La Paz,Computación,Laptop Pro 15,1,8300.22,8300.22,Tarjeta
+TXN-00354,2026-05-14,Santa Cruz,Audio,Audífonos Inalámbricos,4,533.75,2135.0,QR
+TXN-00384,2026-01-26,La Paz,Celulares,Smartphone Xiaomi Redmi,1,2153.38,2153.38,QR
+TXN-00291,2026-05-27,Santa Cruz,Otros,Tablet 10,1,4216.87,4216.87,QR
+TXN-00223,2026-02-13,El Alto,Computación,Laptop Pro 15,1,8925.9,8925.9,Tarjeta
+TXN-00026,2026-01-30,La Paz,Wearables,Smartwatch,1,1686.22,1686.22,Efectivo
+TXN-00330,2026-04-03,Santa Cruz,Computación,Laptop Pro 15,1,7942.41,7942.41,Efectivo
+TXN-00228,2026-03-23,La Paz,Celulares,Smartphone Galaxy S,1,5996.89,5996.89,QR
+TXN-00009,2026-04-06,Oruro,Celulares,Smartphone Galaxy A,1,2691.87,2691.87,QR
+TXN-00394,2026-03-05,La Paz,Accesorios,Powerbank 20000mAh,5,376.11,1880.55,QR
+TXN-00171,2026-03-18,Santa Cruz,Computación,Laptop Air 13,1,5619.72,5619.72,Efectivo
+TXN-00123,2026-05-19,Sucre,Celulares,Smartphone Galaxy S,1,5206.67,5206.67,Efectivo
+TXN-00343,2026-04-18,Tarija,Accesorios,Funda Protectora,3,96.73,290.19,Efectivo
+TXN-00481,2026-03-11,Cochabamba,Wearables,Smartwatch,1,1444.02,1444.02,Efectivo
+TXN-00473,2026-05-06,Sucre,Otros,Webcam HD,1,475.7,475.7,QR
+TXN-00254,2026-03-03,La Paz,Computación,Disco Ssd 1Tb,3,792.77,2378.31,Transferencia
+TXN-00146,2026-05-26,Potosí,Computación,Monitor 4K 27,2,3041.48,6082.96,Tarjeta
+TXN-00015,2026-03-09,Cochabamba,Computación,Monitor 4K 27,1,2600.2,2600.2,QR
+TXN-00195,2026-04-20,Cochabamba,Computación,Laptop Air 13,2,6002.96,12005.92,Efectivo
+TXN-00033,2026-05-18,Sucre,Celulares,Smartphone Galaxy A,2,2449.91,4899.82,QR
+TXN-00267,2026-02-17,La Paz,Accesorios,Powerbank 20000mAh,1,280.51,280.51,QR
+TXN-00326,2026-04-14,Cochabamba,Computación,Laptop Pro 15,1,7488.05,7488.05,QR
+TXN-00251,2026-04-11,Tarija,Accesorios,Cargador USB-C,1,109.61,109.61,Transferencia
+TXN-00332,2026-02-03,El Alto,Otros,Webcam HD,2,503.07,1006.14,Tarjeta
+TXN-00126,2026-03-22,La Paz,Accesorios,Funda Protectora,3,133.15,399.45,Tarjeta
+TXN-00379,2026-02-05,Santa Cruz,Accesorios,Funda Protectora,2,133.84,267.68,Efectivo
+TXN-00120,2026-04-17,Santa Cruz,Otros,Webcam HD,1,556.21,556.21,Efectivo
+TXN-00342,2026-01-20,Santa Cruz,Audio,Audífonos Inalámbricos,1,330.5,330.5,QR
+TXN-00236,2026-05-28,La Paz,Computación,Monitor 4K 27,2,3027.38,6054.76,Efectivo
+TXN-00045,2026-02-15,La Paz,Wearables,Smartwatch,5,1013.52,5067.6,Efectivo
+TXN-00464,2026-04-22,Potosí,Celulares,Smartphone Galaxy S,2,6640.69,13281.38,QR
+TXN-00347,2026-03-14,Santa Cruz,Computación,Laptop Pro 15,2,7711.74,15423.48,Tarjeta
+TXN-00208,2026-05-02,Santa Cruz,Audio,Parlante Bluetooth,2,399.82,799.64,Efectivo
+TXN-00451,2026-05-24,Cochabamba,Accesorios,Powerbank 20000mAh,1,260.77,260.77,QR
+TXN-00221,2026-02-25,El Alto,Accesorios,Cargador USB-C,3,171.9,515.7,Efectivo
+TXN-00397,2026-05-14,Cochabamba,Accesorios,Teclado Mecánico,1,569.64,569.64,Efectivo
+TXN-00117,2026-01-09,Santa Cruz,Computación,Laptop Pro 15,1,7996.38,7996.38,QR
+TXN-00434,2026-04-09,Sucre,Computación,Monitor 4K 27,1,2919.39,2919.39,Efectivo
+TXN-00051,2026-04-13,Cochabamba,Celulares,Smartphone Xiaomi Redmi,1,1697.8,1697.8,QR
+TXN-00376,2026-03-07,Potosí,Accesorios,Teclado Mecánico,3,788.66,2365.98,QR
+TXN-00074,2026-02-13,Tarija,Computación,Laptop Pro 15,2,7944.75,15889.5,QR
+TXN-00492,2026-02-26,Oruro,Computación,Laptop Pro 15,1,8242.74,8242.74,QR
+TXN-00006,2026-05-12,Oruro,Computación,Monitor 4K 27,1,2481.13,2481.13,Efectivo
+TXN-00016,2026-04-09,Tarija,Otros,Tablet 10,1,3813.52,3813.52,Efectivo
+TXN-00322,2026-05-17,Santa Cruz,Computación,Monitor 4K 27,2,3256.17,6512.34,Efectivo
+TXN-00438,2026-02-10,El Alto,Computación,Disco Ssd 1Tb,2,503.22,1006.44,Tarjeta
+TXN-00179,2026-05-02,Santa Cruz,Accesorios,Powerbank 20000mAh,1,254.02,254.02,QR
+TXN-00369,2026-04-17,La Paz,Computación,Laptop Air 13,1,5319.15,5319.15,Efectivo
+TXN-00447,2026-02-02,Sucre,Otros,Tablet 10,1,4337.81,4337.81,Tarjeta
+TXN-00048,2026-01-25,Tarija,Accesorios,Funda Protectora,1,71.26,71.26,Tarjeta
+TXN-00209,2026-05-10,Tarija,Accesorios,Mouse Gamer,3,190.78,572.34,QR
+TXN-00094,2026-03-18,El Alto,Computación,Laptop Pro 15,1,7383.93,7383.93,QR
+TXN-00485,2026-03-25,La Paz,Celulares,Smartphone Xiaomi Redmi,1,1478.74,1478.74,Tarjeta
+TXN-00420,2026-05-25,Sucre,Celulares,Smartphone Galaxy A,1,2215.36,2215.36,QR
+TXN-00124,2026-04-18,Santa Cruz,Otros,Tablet 10,1,3431.02,3431.02,Efectivo
+TXN-00173,2026-04-01,Cochabamba,Accesorios,Mouse Gamer,2,342.7,685.4,QR
+TXN-00454,2026-03-25,La Paz,Accesorios,Powerbank 20000mAh,4,407.71,1630.84,QR
+TXN-00087,2026-05-21,El Alto,Audio,Parlante Bluetooth,1,773.4,773.4,Tarjeta
+TXN-00077,2026-03-19,Santa Cruz,Computación,Monitor 4K 27,1,2908.93,2908.93,Efectivo
+TXN-00037,2026-04-11,Santa Cruz,Accesorios,Teclado Mecánico,2,424.27,848.54,Efectivo
+TXN-00201,2026-02-07,La Paz,Otros,Webcam HD,1,433.23,433.23,QR
+TXN-00290,2026-02-24,El Alto,Otros,Webcam HD,1,323.27,323.27,QR
+TXN-00257,2026-04-07,Cochabamba,Otros,Webcam HD,1,379.06,379.06,Tarjeta
+TXN-00249,2026-01-02,Santa Cruz,Otros,Tablet 10,1,3738.48,3738.48,Tarjeta
+TXN-00237,2026-02-06,Cochabamba,Otros,Tablet 10,1,3454.99,3454.99,QR
+TXN-00008,2026-03-22,Santa Cruz,Wearables,Smartwatch,1,1892.64,1892.64,QR
+TXN-00102,2026-03-20,Oruro,Accesorios,Funda Protectora,2,76.02,152.04,Efectivo
+TXN-00219,2026-05-09,Santa Cruz,Otros,Tablet 10,1,3287.28,3287.28,Efectivo
+TXN-00435,2026-05-03,La Paz,Otros,Webcam HD,2,315.15,630.3,Transferencia
+TXN-00436,2026-02-19,Sucre,Otros,Webcam HD,1,256.22,256.22,Efectivo
+TXN-00340,2026-02-04,La Paz,Computación,Laptop Air 13,1,5877.63,5877.63,QR
+TXN-00078,2026-02-11,La Paz,Accesorios,Powerbank 20000mAh,1,388.04,388.04,QR
+TXN-00400,2026-05-29,Cochabamba,Accesorios,Mouse Gamer,1,442.38,442.38,Efectivo
+TXN-00298,2026-04-14,Santa Cruz,Computación,Laptop Pro 15,2,8637.99,17275.98,Tarjeta
+TXN-00296,2026-05-19,Sucre,Audio,Audífonos Inalámbricos,3,478.38,1435.14,QR
+TXN-00348,2026-05-07,Tarija,Accesorios,Funda Protectora,1,62.02,62.02,Transferencia
+TXN-00164,2026-05-17,El Alto,Computación,Laptop Air 13,1,5732.21,5732.21,QR
+TXN-00426,2026-02-09,La Paz,Accesorios,Funda Protectora,5,99.37,496.85,QR
+TXN-00292,2026-03-23,El Alto,Computación,Disco Ssd 1Tb,1,1065.0,1065.0,Tarjeta
+TXN-00191,2026-03-10,El Alto,Accesorios,Mouse Gamer,1,298.52,298.52,Efectivo
+TXN-00444,2026-04-26,Sucre,Accesorios,Teclado Mecánico,4,792.59,3170.36,QR
+TXN-00031,2026-05-08,Cochabamba,Computación,Laptop Air 13,1,4825.09,4825.09,QR
+TXN-00270,2026-04-20,El Alto,Celulares,Smartphone Galaxy S,1,7074.4,7074.4,Tarjeta
+TXN-00005,2026-04-18,La Paz,Computación,Laptop Air 13,1,5826.33,5826.33,Tarjeta
+TXN-00081,2026-01-05,Cochabamba,Accesorios,Funda Protectora,1,163.7,163.7,Tarjeta
+TXN-00450,2026-05-12,Oruro,Accesorios,Teclado Mecánico,3,837.1,2511.3,Tarjeta
+TXN-00365,2026-05-03,Santa Cruz,Accesorios,Mouse Gamer,3,221.74,665.22,QR
+TXN-00407,2026-03-21,Santa Cruz,Celulares,Smartphone Galaxy S,1,7300.96,7300.96,Efectivo
+TXN-00289,2026-04-21,Cochabamba,Computación,Monitor 4K 27,1,3254.14,3254.14,Transferencia
+TXN-00487,2026-03-13,La Paz,Computación,Laptop Pro 15,1,7277.86,7277.86,Efectivo
+TXN-00275,2026-04-09,Cochabamba,Accesorios,Powerbank 20000mAh,1,378.71,378.71,Efectivo
+TXN-00458,2026-01-15,Cochabamba,Computación,Disco Ssd 1Tb,2,1007.3,2014.6,Efectivo
+TXN-00305,2026-01-10,Santa Cruz,Computación,Laptop Pro 15,1,8610.53,8610.53,QR
+TXN-00169,2026-03-28,La Paz,Computación,Monitor 4K 27,1,2830.19,2830.19,Transferencia
+TXN-00277,2026-01-31,La Paz,Computación,Disco Ssd 1Tb,2,796.51,1593.02,Efectivo
+TXN-00065,2026-03-13,Santa Cruz,Accesorios,Funda Protectora,2,116.96,233.92,Tarjeta
+TXN-00230,2026-05-22,Oruro,Otros,Tablet 10,1,3638.78,3638.78,Efectivo
+TXN-00014,2026-01-21,Potosí,Computación,Disco Ssd 1Tb,1,540.91,540.91,QR
+TXN-00353,2026-05-03,Cochabamba,Audio,Parlante Bluetooth,2,675.2,1350.4,Efectivo
+TXN-00023,2026-02-22,El Alto,Audio,Audífonos Inalámbricos,1,611.97,611.97,QR
+TXN-00499,2026-04-07,Santa Cruz,Celulares,Smartphone Galaxy A,1,1945.91,1945.91,Efectivo
+TXN-00244,2026-01-07,El Alto,Otros,Webcam HD,1,437.18,437.18,Transferencia
+TXN-00118,2026-05-20,Oruro,Accesorios,Teclado Mecánico,1,757.06,757.06,QR
+TXN-00408,2026-05-08,Cochabamba,Accesorios,Cargador USB-C,1,136.53,136.53,QR
+TXN-00040,2026-05-12,El Alto,Computación,Laptop Air 13,2,6386.54,12773.08,Efectivo
+TXN-00306,2026-05-08,Oruro,Computación,Disco Ssd 1Tb,3,866.91,2600.73,QR
+TXN-00495,2026-02-22,Potosí,Otros,Tablet 10,1,3479.06,3479.06,Tarjeta
+TXN-00266,2026-01-31,Cochabamba,Accesorios,Mouse Gamer,2,204.33,408.66,Tarjeta
+TXN-00358,2026-03-15,Cochabamba,Computación,Disco Ssd 1Tb,1,940.74,940.74,QR
+TXN-00478,2026-01-10,Cochabamba,Accesorios,Teclado Mecánico,2,879.46,1758.92,Transferencia
+TXN-00378,2026-05-07,Tarija,Celulares,Smartphone Galaxy A,1,3024.88,3024.88,Efectivo
+TXN-00265,2026-03-17,Potosí,Accesorios,Powerbank 20000mAh,1,234.61,234.61,QR
+TXN-00109,2026-02-13,Sucre,Accesorios,Mouse Gamer,1,291.75,291.75,Transferencia
+TXN-00373,2026-03-03,Santa Cruz,Audio,Parlante Bluetooth,3,529.38,1588.14,QR
+TXN-00247,2026-04-21,Sucre,Accesorios,Teclado Mecánico,2,404.55,809.1,Efectivo
+TXN-00468,2026-03-06,El Alto,Otros,Webcam HD,1,387.26,387.26,QR
+TXN-00387,2026-03-07,El Alto,Accesorios,Powerbank 20000mAh,1,308.26,308.26,Efectivo
+TXN-00315,2026-02-20,Potosí,Otros,Webcam HD,1,619.84,619.84,Efectivo
+TXN-00448,2026-05-07,El Alto,Computación,Laptop Air 13,1,5694.96,5694.96,Efectivo
+TXN-00453,2026-03-24,Cochabamba,Otros,Webcam HD,3,492.9,1478.7,Efectivo
+TXN-00366,2026-01-22,Sucre,Accesorios,Teclado Mecánico,1,577.53,577.53,QR
+TXN-00294,2026-04-03,El Alto,Computación,Monitor 4K 27,1,2251.11,2251.11,QR
+TXN-00043,2026-03-22,Cochabamba,Otros,Webcam HD,1,347.07,347.07,Efectivo
+TXN-00304,2026-01-24,La Paz,Computación,Disco Ssd 1Tb,2,880.52,1761.04,Efectivo
+TXN-00022,2026-04-20,La Paz,Accesorios,Teclado Mecánico,1,891.3,891.3,QR
+TXN-00497,2026-01-28,Cochabamba,Otros,Tablet 10,1,3386.32,3386.32,Efectivo
+TXN-00316,2026-03-21,Santa Cruz,Accesorios,Powerbank 20000mAh,1,257.19,257.19,Efectivo
+TXN-00457,2026-03-09,La Paz,Otros,Webcam HD,4,482.86,1931.44,QR
+TXN-00470,2026-05-08,La Paz,Accesorios,Powerbank 20000mAh,1,373.96,373.96,QR
+TXN-00242,2026-05-05,La Paz,Audio,Parlante Bluetooth,2,975.14,1950.29,Tarjeta
+TXN-00012,2026-03-09,El Alto,Wearables,Smartwatch,4,1344.54,5378.16,QR
+TXN-00125,2026-03-28,Oruro,Celulares,Smartphone Xiaomi Redmi,1,2576.93,2576.93,Tarjeta
+TXN-00273,2026-03-12,El Alto,Accesorios,Cargador USB-C,4,171.48,685.92,QR
+TXN-00206,2026-05-29,Sucre,Accesorios,Cargador USB-C,5,125.88,629.4,Efectivo
+TXN-00132,2026-05-15,Cochabamba,Otros,Tablet 10,1,2506.73,2506.73,QR
+TXN-00363,2026-02-13,La Paz,Celulares,Smartphone Galaxy A,2,2627.8,5255.6,Efectivo
+TXN-00198,2026-01-12,Tarija,Accesorios,Powerbank 20000mAh,2,260.01,520.02,Tarjeta
+TXN-00133,2026-03-14,El Alto,Computación,Monitor 4K 27,1,2521.69,2521.69,Efectivo
+TXN-00391,2026-03-03,El Alto,Wearables,Smartwatch,1,1945.74,1945.74,Tarjeta
+TXN-00073,2026-05-23,Santa Cruz,Celulares,Smartphone Galaxy S,1,7365.52,7365.52,Efectivo
+TXN-00186,2026-05-12,La Paz,Celulares,Smartphone Galaxy S,1,5496.47,5496.47,QR
+TXN-00139,2026-04-24,Potosí,Celulares,Smartphone Galaxy S,1,5913.65,5913.65,QR
+TXN-00417,2026-03-17,Santa Cruz,Celulares,Smartphone Galaxy S,1,5905.27,5905.27,QR
+TXN-00099,2026-03-28,Santa Cruz,Otros,Tablet 10,2,2565.19,5130.38,QR
+TXN-00409,2026-02-24,La Paz,Computación,Laptop Pro 15,1,7888.09,7888.09,QR
+TXN-00374,2026-02-25,Sucre,Accesorios,Teclado Mecánico,1,397.66,397.66,Efectivo
+TXN-00437,2026-03-30,Cochabamba,Audio,Audífonos Inalámbricos,1,473.09,473.09,QR
+TXN-00480,2026-01-29,El Alto,Computación,Laptop Pro 15,1,8260.77,8260.77,Efectivo
+TXN-00452,2026-05-23,Sucre,Otros,Tablet 10,1,3663.28,3663.28,Transferencia
+TXN-00011,2026-02-19,El Alto,Accesorios,Funda Protectora,1,84.43,84.43,Efectivo
+TXN-00063,2026-05-08,El Alto,Accesorios,Powerbank 20000mAh,1,328.62,328.62,QR
+TXN-00160,2026-03-25,La Paz,Computación,Monitor 4K 27,1,2783.91,2783.91,Tarjeta
+TXN-00158,2026-02-06,La Paz,Otros,Webcam HD,1,294.98,294.98,Tarjeta
+TXN-00419,2026-01-07,El Alto,Audio,Audífonos Inalámbricos,2,450.92,901.84,Tarjeta
+TXN-00362,2026-05-24,Cochabamba,Computación,Laptop Pro 15,1,7623.39,7623.39,Efectivo
+TXN-00488,2026-02-28,La Paz,Accesorios,Mouse Gamer,2,271.74,543.48,Efectivo
+TXN-00339,2026-02-03,Santa Cruz,Computación,Disco Ssd 1Tb,1,997.35,997.35,Efectivo
+TXN-00172,2026-05-27,Cochabamba,Celulares,Smartphone Xiaomi Redmi,1,2368.67,2368.67,QR
+TXN-00030,2026-05-18,El Alto,Audio,Audífonos Inalámbricos,1,689.31,689.31,Efectivo
+TXN-00422,2026-01-22,El Alto,Computación,Disco Ssd 1Tb,4,1067.72,4270.88,Tarjeta
+TXN-00167,2026-05-22,Cochabamba,Celulares,Smartphone Xiaomi Redmi,1,1775.03,1775.03,Efectivo
+TXN-00240,2026-03-14,Tarija,Computación,Monitor 4K 27,1,2617.61,2617.61,Efectivo
+TXN-00211,2026-03-08,Santa Cruz,Computación,Disco Ssd 1Tb,1,497.87,497.87,Efectivo
+TXN-00144,2026-02-27,Tarija,Accesorios,Funda Protectora,1,107.72,107.72,Efectivo
+TXN-00307,2026-01-31,La Paz,Celulares,Smartphone Galaxy S,1,5774.71,5774.71,QR
+TXN-00276,2026-04-21,Cochabamba,Computación,Monitor 4K 27,1,2415.2,2415.2,QR
+TXN-00159,2026-04-01,Tarija,Computación,Laptop Air 13,1,5409.01,5409.01,Efectivo
+TXN-00193,2026-02-20,Cochabamba,Otros,Tablet 10,1,4209.0,4209.0,Efectivo
+TXN-00418,2026-03-29,La Paz,Accesorios,Powerbank 20000mAh,1,303.79,303.79,Efectivo
+TXN-00076,2026-05-24,El Alto,Audio,Parlante Bluetooth,2,513.31,1026.62,QR
+TXN-00093,2026-03-26,Santa Cruz,Accesorios,Cargador USB-C,2,193.59,387.18,Tarjeta
+TXN-00245,2026-03-06,Santa Cruz,Accesorios,Mouse Gamer,2,250.85,501.7,Efectivo
+TXN-00440,2026-05-26,Santa Cruz,Otros,Webcam HD,3,544.82,1634.46,QR
+TXN-00271,2026-05-25,Oruro,Audio,Parlante Bluetooth,4,459.1,1836.4,Efectivo
+TXN-00331,2026-01-17,Santa Cruz,Audio,Parlante Bluetooth,3,619.51,1858.53,Tarjeta
+TXN-00057,2026-05-24,Santa Cruz,Computación,Laptop Pro 15,1,8735.63,8735.63,QR
+TXN-00090,2026-04-22,Oruro,Celulares,Smartphone Galaxy A,1,2486.04,2486.04,Efectivo
+TXN-00415,2026-03-05,La Paz,Audio,Parlante Bluetooth,1,426.73,426.73,Tarjeta
+TXN-00295,2026-04-18,Santa Cruz,Otros,Webcam HD,1,290.14,290.14,Efectivo
+TXN-00138,2026-04-23,Santa Cruz,Computación,Disco Ssd 1Tb,2,638.93,1277.86,QR
+TXN-00140,2026-05-08,Oruro,Otros,Tablet 10,2,4048.96,8097.92,Tarjeta
+TXN-00107,2026-02-04,El Alto,Computación,Disco Ssd 1Tb,3,875.16,2625.48,Tarjeta
+TXN-00082,2026-02-12,Santa Cruz,Celulares,Smartphone Galaxy A,1,3132.08,3132.08,Efectivo
+TXN-00035,2026-02-17,La Paz,Accesorios,Cargador USB-C,3,165.43,496.29,QR
+TXN-00095,2026-02-09,Santa Cruz,Accesorios,Teclado Mecánico,2,558.63,1117.26,Tarjeta
+TXN-00113,2026-05-16,El Alto,Audio,Audífonos Inalámbricos,3,494.35,1483.05,Transferencia
+TXN-00163,2026-03-05,La Paz,Audio,Audífonos Inalámbricos,4,497.42,1989.68,QR
+TXN-00038,2026-04-10,El Alto,Otros,Webcam HD,1,330.7,330.7,QR
+TXN-00314,2026-05-07,El Alto,Accesorios,Powerbank 20000mAh,1,397.69,397.69,Efectivo
+TXN-00252,2026-05-28,La Paz,Celulares,Smartphone Galaxy A,1,2083.14,2083.14,QR
+TXN-00155,2026-02-21,Potosí,Celulares,Smartphone Galaxy A,1,2971.45,2971.45,Transferencia
+TXN-00027,2026-01-22,Santa Cruz,Otros,Webcam HD,1,419.73,419.73,Efectivo
+TXN-00479,2026-04-16,Tarija,Wearables,Smartwatch,2,1180.17,2360.34,Tarjeta
+TXN-00079,2026-05-09,El Alto,Computación,Disco Ssd 1Tb,3,734.01,2202.03,Tarjeta
+TXN-00279,2026-04-08,El Alto,Accesorios,Cargador USB-C,3,98.87,296.61,Efectivo
+TXN-00080,2026-02-03,Santa Cruz,Wearables,Smartwatch,4,915.11,3660.44,Tarjeta
+TXN-00239,2026-03-18,El Alto,Accesorios,Funda Protectora,2,90.11,180.22,QR
+TXN-00469,2026-01-25,El Alto,Audio,Audífonos Inalámbricos,1,410.5,410.5,QR
+TXN-00402,2026-01-29,El Alto,Accesorios,Funda Protectora,2,75.14,150.28,Efectivo
+TXN-00431,2026-01-10,La Paz,Wearables,Smartwatch,1,2060.5,2060.5,QR
+TXN-00323,2026-03-27,Sucre,Computación,Laptop Pro 15,1,8403.72,8403.72,Transferencia
+TXN-00067,2026-05-04,Sucre,Computación,Disco Ssd 1Tb,2,791.25,1582.5,QR
+TXN-00136,2026-02-15,La Paz,Celulares,Smartphone Galaxy A,1,3071.57,3071.57,Tarjeta
+TXN-00143,2026-02-05,Cochabamba,Accesorios,Teclado Mecánico,2,539.36,1078.72,Efectivo
+TXN-00220,2026-01-19,El Alto,Accesorios,Cargador USB-C,2,126.17,252.34,Efectivo
+TXN-00021,2026-01-25,Tarija,Computación,Laptop Pro 15,1,7005.57,7005.57,Transferencia
+TXN-00194,2026-03-23,La Paz,Audio,Parlante Bluetooth,4,342.1,1368.4,Efectivo
+TXN-00427,2026-03-08,Oruro,Wearables,Smartwatch,1,1889.87,1889.87,Efectivo
+TXN-00264,2026-03-31,Sucre,Accesorios,Teclado Mecánico,1,751.54,751.54,QR
+TXN-00390,2026-05-05,La Paz,Otros,Webcam HD,1,616.9,616.9,QR
+TXN-00096,2026-04-07,Cochabamba,Computación,Disco Ssd 1Tb,4,977.73,3910.92,Efectivo
+TXN-00039,2026-04-04,Oruro,Audio,Audífonos Inalámbricos,2,323.73,647.46,Transf.
+TXN-00467,2026-03-16,El Alto,Computación,Monitor 4K 27,1,3196.9,3196.9,Efectivo
+TXN-00372,2026-03-18,Tarija,Accesorios,Mouse Gamer,1,305.38,305.38,Transferencia
+TXN-00100,2026-02-28,El Alto,Computación,Laptop Pro 15,2,7617.69,15235.38,QR
+TXN-00429,2026-03-28,La Paz,Celulares,Smartphone Galaxy S,1,7202.88,7202.88,Efectivo
+TXN-00280,2026-05-06,Cochabamba,Accesorios,Teclado Mecánico,1,873.14,873.14,Transferencia
+TXN-00189,2026-05-11,Santa Cruz,Accesorios,Teclado Mecánico,2,856.31,1712.62,QR
+TXN-00116,2026-04-14,Santa Cruz,Otros,Tablet 10,1,4375.05,4375.05,QR
+TXN-00227,2026-02-10,La Paz,Celulares,Smartphone Galaxy A,2,2459.79,4919.58,QR
+TXN-00104,2026-02-07,Cochabamba,Celulares,Smartphone Galaxy S,2,7124.23,14248.46,QR
+TXN-00321,2026-05-06,Potosí,Accesorios,Funda Protectora,1,106.32,106.32,QR
+TXN-00349,2026-04-19,La Paz,Audio,Parlante Bluetooth,2,471.48,942.96,Efectivo
+TXN-00351,2026-03-23,Santa Cruz,Accesorios,Mouse Gamer,4,325.03,1300.12,QR
+TXN-00283,2026-03-09,Cochabamba,Audio,Audífonos Inalámbricos,1,675.7,675.7,QR
+TXN-00361,2026-02-10,Santa Cruz,Computación,Disco Ssd 1Tb,2,773.57,1547.14,QR
+TXN-00385,2026-03-31,La Paz,Wearables,Smartwatch,4,1197.78,4791.12,QR
+TXN-00386,2026-05-21,Santa Cruz,Audio,Parlante Bluetooth,1,788.3,788.3,Tarjeta
+TXN-00329,2026-05-25,El Alto,Otros,Tablet 10,1,4080.52,4080.52,QR
+TXN-00399,2026-01-18,Potosí,Celulares,Smartphone Xiaomi Redmi,1,1567.8,1567.8,Efectivo
+TXN-00148,2026-02-01,Santa Cruz,Accesorios,Powerbank 20000mAh,1,405.67,405.67,Tarjeta
+TXN-00262,2026-03-17,Santa Cruz,Celulares,Smartphone Galaxy S,1,7390.77,7390.77,QR
+TXN-00122,2026-05-14,Santa Cruz,Otros,Webcam HD,1,568.33,568.33,Tarjeta
+TXN-00200,2026-04-22,Sucre,Celulares,Smartphone Xiaomi Redmi,1,2204.14,2204.14,Tarjeta
+TXN-00383,2026-05-22,Tarija,Computación,Monitor 4K 27,1,3024.81,3024.81,Efectivo
+TXN-00472,2026-01-19,El Alto,Accesorios,Teclado Mecánico,3,593.19,1779.57,Efectivo
+TXN-00341,2026-01-14,Oruro,Computación,Laptop Air 13,1,6094.29,6094.29,QR
+TXN-00498,2026-04-10,Cochabamba,Accesorios,Funda Protectora,2,130.09,260.18,QR
+TXN-00371,2026-02-15,Potosí,Accesorios,Mouse Gamer,1,306.89,306.89,QR
+TXN-00184,2026-01-28,Sucre,Celulares,Smartphone Galaxy S,2,7363.27,14726.54,QR
+TXN-00017,2026-04-24,El Alto,Accesorios,Funda Protectora,1,64.77,64.77,Efectivo
+TXN-00346,2026-01-10,El Alto,Celulares,Smartphone Galaxy A,1,2671.95,2671.95,QR
+TXN-00105,2026-03-23,La Paz,Celulares,Smartphone Galaxy A,1,2617.59,2617.59,Efectivo
+TXN-00152,2026-01-16,Santa Cruz,Otros,Tablet 10,1,2624.5,2624.5,Tarjeta
+TXN-00032,2026-03-13,Santa Cruz,Computación,Monitor 4K 27,1,2621.35,2621.35,Efectivo
+TXN-00328,2026-03-08,El Alto,Celulares,Smartphone Galaxy A,2,2002.73,4005.46,Tarjeta
+TXN-00129,2026-04-13,Potosí,Wearables,Smartwatch,1,1826.91,1826.91,Efectivo
+TXN-00500,2026-05-12,Cochabamba,Celulares,Smartphone Galaxy S,1,6859.62,6859.62,QR
+TXN-00083,2026-05-04,Cochabamba,Computación,Monitor 4K 27,1,2248.89,2248.89,Tarjeta
+TXN-00137,2026-03-10,Potosí,Otros,Tablet 10,1,4320.26,4320.26,Efectivo
+TXN-00357,2026-01-09,Santa Cruz,Accesorios,Powerbank 20000mAh,1,411.77,411.77,Tarjeta
+TXN-00029,2026-04-05,Cochabamba,Computación,Laptop Air 13,1,4985.76,4985.76,Tarjeta
+TXN-00474,2026-01-22,La Paz,Otros,Tablet 10,1,2704.72,2704.72,Efectivo
+TXN-00075,2026-04-08,Oruro,Wearables,Smartwatch,2,1784.39,3568.78,QR
+TXN-00196,2026-04-26,Santa Cruz,Computación,Monitor 4K 27,1,2631.4,2631.4,Efectivo
+TXN-00013,2026-04-12,Cochabamba,Computación,Monitor 4K 27,1,3071.12,3071.12,QR
+TXN-00432,2026-05-08,Potosí,Celulares,Smartphone Galaxy A,1,2425.71,2425.71,Efectivo
+TXN-00445,2026-02-24,Oruro,Celulares,Smartphone Xiaomi Redmi,1,1608.45,1608.45,Transferencia
+TXN-00007,2026-01-08,Cochabamba,Accesorios,Teclado Mecánico,1,503.07,503.07,Efectivo
+TXN-00217,2026-02-14,El Alto,Audio,Parlante Bluetooth,2,537.54,1075.08,Efectivo
+TXN-00147,2026-03-24,La Paz,Accesorios,Teclado Mecánico,1,522.81,522.81,Efectivo
+TXN-00274,2026-03-15,Sucre,Otros,Tablet 10,1,2904.02,2904.02,Efectivo
+TXN-00214,2026-01-31,Cochabamba,Audio,Audífonos Inalámbricos,1,327.6,327.6,Tarjeta
+TXN-00293,2026-02-18,Oruro,Celulares,Smartphone Xiaomi Redmi,2,2394.53,4789.06,Efectivo
+TXN-00299,2026-01-31,Tarija,Celulares,Smartphone Xiaomi Redmi,1,2500.54,2500.54,QR
+TXN-00246,2026-03-30,Santa Cruz,Accesorios,Mouse Gamer,4,347.34,1389.36,Efectivo
+TXN-00482,2026-01-28,El Alto,Accesorios,Funda Protectora,2,106.45,212.9,Efectivo
+TXN-00181,2026-04-22,Santa Cruz,Audio,Parlante Bluetooth,1,599.55,599.55,Efectivo
+TXN-00060,2026-04-10,Santa Cruz,Computación,Monitor 4K 27,2,2980.51,5961.02,Transferencia
+TXN-00166,2026-03-15,Cochabamba,Accesorios,Funda Protectora,1,101.44,101.44,Efectivo
+TXN-00486,2026-05-08,Tarija,Wearables,Smartwatch,3,1090.95,3272.85,Efectivo
+TXN-00278,2026-03-07,Oruro,Accesorios,Teclado Mecánico,3,884.92,2654.76,QR
+TXN-00258,2026-05-20,El Alto,Celulares,Smartphone Xiaomi Redmi,1,1940.43,1940.43,Efectivo
+TXN-00092,2026-02-08,Santa Cruz,Celulares,Smartphone Galaxy A,1,2622.53,2622.53,Tarjeta
+TXN-00333,2026-05-01,El Alto,Accesorios,Powerbank 20000mAh,1,337.95,337.95,QR
+TXN-00068,2026-05-29,Sucre,Audio,Audífonos Inalámbricos,2,715.16,1430.32,QR
+TXN-00413,2026-03-19,Santa Cruz,Accesorios,Cargador USB-C,1,158.28,158.28,Efectivo
+TXN-00177,2026-03-14,La Paz,Otros,Webcam HD,1,258.91,258.91,Tarjeta
+TXN-00352,2026-05-22,Sucre,Computación,Disco Ssd 1Tb,3,526.34,1579.02,Tarjeta
+TXN-00149,2026-04-15,Oruro,Accesorios,Mouse Gamer,2,343.02,686.04,Efectivo
+TXN-00320,2026-03-25,Santa Cruz,Computación,Disco Ssd 1Tb,4,848.93,3395.72,Efectivo
+TXN-00108,2026-02-10,Cochabamba,Accesorios,Teclado Mecánico,1,826.38,826.38,Tarjeta
+TXN-00103,2026-05-14,El Alto,Accesorios,Funda Protectora,1,101.31,101.31,QR
+TXN-00112,2026-03-21,Cochabamba,Otros,Tablet 10,1,2384.49,2384.49,Efectivo
+TXN-00324,2026-01-21,La Paz,Accesorios,Mouse Gamer,1,225.62,225.62,Efectivo
+TXN-00398,2026-01-24,Santa Cruz,Accesorios,Mouse Gamer,1,428.98,428.98,Efectivo
+TXN-00161,2026-04-30,Santa Cruz,Celulares,Smartphone Xiaomi Redmi,1,1665.86,1665.86,QR
+TXN-00446,2026-04-19,Oruro,Accesorios,Powerbank 20000mAh,4,348.13,1392.52,Efectivo
+TXN-00443,2026-04-09,Cochabamba,Accesorios,Teclado Mecánico,1,905.95,905.95,Transferencia
+TXN-00154,2026-03-13,La Paz,Wearables,Smartwatch,5,1530.58,7652.9,QR
+TXN-00263,2026-04-14,Cochabamba,Accesorios,Teclado Mecánico,1,820.5,820.5,Efectivo
+TXN-00359,2026-01-14,Santa Cruz,Accesorios,Funda Protectora,1,88.12,88.12,QR
+TXN-00309,2026-01-13,Cochabamba,Otros,Tablet 10,1,2969.34,2969.34,Tarjeta
+TXN-00496,2026-02-23,La Paz,Computación,Laptop Air 13,2,5889.01,11778.02,Transferencia
+TXN-00071,2026-03-29,El Alto,Audio,Parlante Bluetooth,1,708.13,708.13,QR
+TXN-00404,2026-04-01,La Paz,Accesorios,Teclado Mecánico,1,913.18,913.18,QR
+TXN-00459,2026-04-04,Potosí,Accesorios,Cargador USB-C,1,163.96,163.96,Tarjeta
+TXN-00151,2026-05-23,El Alto,Computación,Laptop Air 13,1,999999.0,999999.0,QR
+TXN-00176,2026-04-03,El Alto,Audio,Audífonos Inalámbricos,3,608.64,1825.92,Efectivo
+TXN-00204,2026-04-29,Santa Cruz,Accesorios,Mouse Gamer,2,214.25,428.5,Efectivo
+TXN-00141,2026-04-22,El Alto,Accesorios,Mouse Gamer,2,346.27,692.54,QR
+TXN-00128,2026-04-14,Tarija,Wearables,Smartwatch,1,1507.44,1507.44,QR
+TXN-00392,2026-04-08,Tarija,Celulares,Smartphone Xiaomi Redmi,1,1875.61,1875.61,Efectivo
+TXN-00312,2026-05-02,La Paz,Celulares,Smartphone Galaxy S,1,6164.8,6164.8,QR
+TXN-00215,2026-01-14,Santa Cruz,Accesorios,Cargador USB-C,1,133.22,133.22,Efectivo
+TXN-00197,2026-02-28,El Alto,Accesorios,Mouse Gamer,1,327.39,327.39,Efectivo
+TXN-00405,2026-04-17,La Paz,Celulares,Smartphone Galaxy A,1,2926.08,2926.08,Efectivo
+TXN-00165,2026-04-29,Santa Cruz,Celulares,Smartphone Galaxy S,1,7262.05,7262.05,QR
+TXN-00311,2026-02-07,Santa Cruz,Otros,Webcam HD,1,451.77,451.77,Transferencia
+TXN-00465,2026-02-12,El Alto,Celulares,Smartphone Galaxy A,1,2643.3,2643.3,Efectivo
+TXN-00462,2026-05-29,La Paz,Computación,Monitor 4K 27,1,3371.45,3371.45,Transferencia
+TXN-00199,2026-01-18,Cochabamba,Celulares,Smartphone Galaxy S,1,5535.27,5535.27,QR
+TXN-00054,2026-05-04,Cochabamba,Celulares,Smartphone Galaxy A,1,3175.49,3175.49,Efectivo
+TXN-00066,2026-01-14,Cochabamba,Celulares,Smartphone Galaxy A,1,2876.25,2876.25,Efectivo
+TXN-00375,2026-01-25,Cochabamba,Audio,Audífonos Inalámbricos,1,539.89,539.89,Tarjeta
+TXN-00089,2026-02-28,Santa Cruz,Accesorios,Funda Protectora,2,99.45,198.9,QR
+TXN-00297,2026-05-16,Santa Cruz,Computación,Laptop Air 13,1,5719.98,5719.98,QR
+TXN-00355,2026-04-03,Sucre,Accesorios,Teclado Mecánico,2,863.57,1727.14,Efectivo
+TXN-00091,2026-05-11,La Paz,Celulares,Smartphone Xiaomi Redmi,1,1618.21,1618.21,Tarjeta
+TXN-00483,2026-04-20,El Alto,Computación,Disco Ssd 1Tb,1,998.6,998.6,Tarjeta
+TXN-00248,2026-04-21,Santa Cruz,Computación,Disco Ssd 1Tb,4,500.29,2001.16,QR
+TXN-00300,2026-04-17,Santa Cruz,Accesorios,Powerbank 20000mAh,1,263.46,263.46,QR
+TXN-00222,2026-04-15,Potosí,Accesorios,Powerbank 20000mAh,1,223.75,223.75,QR
+TXN-00284,2026-02-24,La Paz,Computación,Disco Ssd 1Tb,1,787.47,787.47,Efectivo
+TXN-00025,2026-01-02,Santa Cruz,Accesorios,Teclado Mecánico,1,762.23,762.23,Efectivo
+TXN-00377,2026-05-15,La Paz,Otros,Tablet 10,1,3877.83,3877.83,Tarjeta
+TXN-00272,2026-05-26,El Alto,Celulares,Smartphone Galaxy A,1,2312.15,2312.15,QR
+TXN-00003,2026-05-01,Cochabamba,Computación,Disco Ssd 1Tb,2,627.7,1255.4,QR
+TXN-00069,2026-03-06,Sucre,Audio,Audífonos Inalámbricos,4,490.7,1962.8,Tarjeta
+TXN-00259,2026-03-31,La Paz,Accesorios,Powerbank 20000mAh,3,274.54,823.62,Transferencia
+TXN-00412,2026-04-09,La Paz,Accesorios,Cargador USB-C,1,140.25,140.25,Tarjeta
+TXN-00455,2026-02-19,La Paz,Otros,Tablet 10,2,4234.18,8468.36,QR
+TXN-00424,2026-05-17,Potosí,Computación,Laptop Air 13,2,4958.15,9916.3,QR
+TXN-00231,2026-01-08,La Paz,Computación,Monitor 4K 27,1,2981.52,2981.52,Tarjeta
+TXN-00396,2026-01-17,Cochabamba,Computación,Monitor 4K 27,2,2273.09,4546.18,Tarjeta
+TXN-00064,2026-03-28,El Alto,Accesorios,Powerbank 20000mAh,1,185.86,185.86,Efectivo
+TXN-00302,2026-02-24,Santa Cruz,Accesorios,Teclado Mecánico,1,513.66,513.66,Tarjeta
+TXN-00345,2026-05-12,La Paz,Celulares,Smartphone Galaxy A,1,2258.75,2258.75,Efectivo
+TXN-00449,2026-01-05,El Alto,Accesorios,Funda Protectora,3,145.3,435.9,Efectivo
+TXN-00441,2026-03-09,Santa Cruz,Accesorios,Cargador USB-C,2,141.61,283.22,Tarjeta
+TXN-00213,2026-01-23,La Paz,Accesorios,Funda Protectora,2,148.72,297.44,Efectivo
+TXN-00388,2026-05-26,El Alto,Audio,Parlante Bluetooth,1,608.39,608.39,Efectivo
+TXN-00056,2026-04-09,El Alto,Accesorios,Cargador USB-C,1,166.71,166.71,QR
+TXN-00174,2026-05-19,Cochabamba,Computación,Disco Ssd 1Tb,1,707.68,707.68,Efectivo
+TXN-00460,2026-03-26,Sucre,Wearables,Smartwatch,1,1797.8,1797.8,QR
+TXN-00098,2026-01-02,El Alto,Wearables,Smartwatch,2,1227.83,2455.66,Efectivo
+TXN-00401,2026-01-29,Santa Cruz,Celulares,Smartphone Galaxy S,1,7144.39,7144.39,QR
+TXN-00475,2026-05-26,Potosí,Audio,Audífonos Inalámbricos,1,653.64,653.64,QR
+TXN-00235,2026-03-04,Santa Cruz,Celulares,Smartphone Galaxy A,2,2271.25,4542.5,Transferencia
+TXN-00111,2026-04-01,La Paz,Accesorios,Mouse Gamer,3,362.29,1086.87,Efectivo
+TXN-00202,2026-02-26,Cochabamba,Celulares,Smartphone Galaxy S,1,7799.94,7799.94,Efectivo
+TXN-00062,2026-05-06,Santa Cruz,Audio,Audífonos Inalámbricos,4,509.27,2037.08,Efectivo
+TXN-00097,2026-02-04,Santa Cruz,Computación,Disco Ssd 1Tb,2,1134.33,2268.66,QR
+TXN-00101,2026-01-05,Sucre,Audio,Parlante Bluetooth,2,324.45,648.9,QR
+TXN-00313,2026-05-24,Cochabamba,Celulares,Smartphone Galaxy A,1,3035.71,3035.71,QR
+TXN-00131,2026-04-10,Santa Cruz,Otros,Webcam HD,1,474.63,474.63,QR
+TXN-00442,2026-01-16,El Alto,Computación,Disco Ssd 1Tb,3,1080.16,3240.48,Efectivo
+TXN-00210,2026-01-30,La Paz,Computación,Laptop Air 13,1,5672.7,5672.7,QR
+TXN-00370,2026-04-30,Santa Cruz,Celulares,Smartphone Xiaomi Redmi,1,1907.65,1907.65,QR
+TXN-00381,2026-05-22,Cochabamba,Celulares,Smartphone Galaxy S,2,5895.09,11790.18,Efectivo
+TXN-00368,2026-05-19,Santa Cruz,Celulares,Smartphone Galaxy S,1,6951.33,6951.33,Efectivo
+TXN-00421,2026-05-01,Cochabamba,Accesorios,Funda Protectora,1,144.5,144.5,QR
+TXN-00072,2026-01-14,La Paz,Accesorios,Teclado Mecánico,2,754.73,1509.46,Efectivo
+TXN-00253,2026-04-11,El Alto,Accesorios,Mouse Gamer,1,207.91,207.91,Tarjeta
+TXN-00085,2026-05-20,Cochabamba,Computación,Laptop Air 13,1,4973.23,4973.23,QR
+TXN-00024,2026-03-19,Santa Cruz,Accesorios,Powerbank 20000mAh,1,209.04,209.04,QR
+TXN-00055,2026-04-12,El Alto,Wearables,Smartwatch,1,2079.44,2079.44,QR
+TXN-00360,2026-03-26,La Paz,Otros,Webcam HD,1,517.46,517.46,Tarjeta
+TXN-00192,2026-03-18,Tarija,Computación,Laptop Air 13,1,5845.51,5845.51,Tarjeta
+TXN-00268,2026-01-07,Oruro,Accesorios,Funda Protectora,1,136.98,136.98,Tarjeta
+TXN-00281,2026-05-28,La Paz,Otros,Webcam HD,1,539.43,539.43,Tarjeta
+TXN-00150,2026-02-16,El Alto,Otros,Webcam HD,4,293.12,1172.48,QR
+TXN-00410,2026-03-12,La Paz,Accesorios,Powerbank 20000mAh,1,212.93,212.93,Efectivo
+TXN-00325,2026-04-01,Cochabamba,Accesorios,Powerbank 20000mAh,1,297.09,297.09,QR
+TXN-00425,2026-03-21,Tarija,Audio,Audífonos Inalámbricos,2,619.16,1238.32,QR
+TXN-00182,2026-05-28,La Paz,Accesorios,Funda Protectora,1,50.29,50.29,Tarjeta
+TXN-00477,2026-01-19,Cochabamba,Computación,Laptop Pro 15,1,8676.05,8676.05,QR
+TXN-00002,2026-04-18,Santa Cruz,Accesorios,Teclado Mecánico,1,430.6,430.6,Efectivo
+TXN-00114,2026-04-10,El Alto,Celulares,Smartphone Galaxy S,1,7430.11,7430.11,QR
+TXN-00338,2026-05-14,El Alto,Computación,Laptop Pro 15,1,7977.45,7977.45,Transferencia
+TXN-00389,2026-03-04,Cochabamba,Celulares,Smartphone Galaxy S,1,5458.89,5458.89,Efectivo
+TXN-00050,2026-03-30,Sucre,Otros,Tablet 10,1,2352.05,2352.05,Tarjeta
+TXN-00059,2026-04-18,Tarija,Computación,Monitor 4K 27,1,2966.96,2966.96,QR
+TXN-00232,2026-04-12,Santa Cruz,Accesorios,Funda Protectora,2,115.91,231.82,Efectivo
+TXN-00463,2026-02-04,La Paz,Audio,Parlante Bluetooth,4,379.0,1516.0,Transferencia
+TXN-00476,2026-03-28,Santa Cruz,Computación,Laptop Air 13,1,5354.42,5354.42,Efectivo
+TXN-00337,2026-05-11,La Paz,Computación,Disco Ssd 1Tb,2,891.29,1782.58,QR
+TXN-00367,2026-04-12,Santa Cruz,Wearables,Smartwatch,2,1596.21,3192.42,QR
+TXN-00243,2026-02-11,Oruro,Audio,Audífonos Inalámbricos,1,369.66,369.66,Efectivo
+TXN-00308,2026-01-12,Cochabamba,Accesorios,Mouse Gamer,2,363.63,727.26,Efectivo
+TXN-00318,2026-05-24,El Alto,Accesorios,Cargador USB-C,1,136.94,136.94,Efectivo
+TXN-00393,2026-04-17,La Paz,Audio,Audífonos Inalámbricos,1,405.37,405.37,Efectivo
+TXN-00287,2026-03-19,La Paz,Otros,Webcam HD,1,409.76,409.76,Efectivo
+TXN-00170,2026-04-12,Cochabamba,Accesorios,Powerbank 20000mAh,5,353.05,1765.25,Tarjeta
+TXN-00233,2026-04-08,Cochabamba,Celulares,Smartphone Xiaomi Redmi,1,2035.35,2035.35,QR
+TXN-00433,2026-05-08,La Paz,Computación,Laptop Air 13,1,5006.47,5006.47,Tarjeta
+TXN-00115,2026-02-04,Santa Cruz,Accesorios,Powerbank 20000mAh,1,188.81,188.81,Tarjeta
+TXN-00028,2026-05-04,Santa Cruz,Audio,Audífonos Inalámbricos,2,611.63,1223.26,QR
+TXN-00491,2026-05-22,El Alto,Computación,Disco Ssd 1Tb,3,823.9,2471.7,QR
+TXN-00187,2026-02-06,Oruro,Celulares,Smartphone Galaxy S,1,5583.99,5583.99,QR
+TXN-00175,2026-04-13,La Paz,Accesorios,Powerbank 20000mAh,1,413.23,413.23,Tarjeta
+TXN-00234,2026-01-25,La Paz,Otros,Tablet 10,2,3387.27,6774.54,Efectivo
+TXN-00344,2026-01-10,Potosí,Otros,Webcam HD,1,304.44,304.44,QR
+TXN-00336,2026-01-14,Potosí,Computación,Monitor 4K 27,2,2751.03,5502.06,QR
+TXN-00106,2026-03-22,El Alto,Accesorios,Mouse Gamer,2,372.09,744.18,Efectivo
+TXN-00288,2026-01-10,La Paz,Accesorios,Cargador USB-C,1,193.92,193.92,QR
+TXN-00261,2026-03-20,Santa Cruz,Celulares,Smartphone Galaxy S,1,6776.28,6776.28,QR
+TXN-00456,2026-02-21,Santa Cruz,Computación,Laptop Air 13,1,4932.27,4932.27,Efectivo
+TXN-00156,2026-04-03,La Paz,Accesorios,Mouse Gamer,1,233.07,233.07,Tarjeta
+TXN-00327,2026-02-17,Tarija,Accesorios,Funda Protectora,1,57.04,57.04,Efectivo
+TXN-00317,2026-05-16,El Alto,Celulares,Smartphone Xiaomi Redmi,1,1996.73,1996.73,QR
+TXN-00310,2026-01-15,Santa Cruz,Computación,Disco Ssd 1Tb,3,630.98,1892.94,Efectivo
+TXN-00406,2026-02-03,Santa Cruz,Accesorios,Funda Protectora,2,125.07,250.14,QR
+TXN-00047,2026-03-30,Santa Cruz,Computación,Laptop Pro 15,1,7831.49,7831.49,QR
+TXN-00423,2026-03-31,Cochabamba,Celulares,Smartphone Xiaomi Redmi,2,1646.23,3292.46,Efectivo
+TXN-00001,2026-04-29,La Paz,Accesorios,Mouse Gamer,2,226.96,453.92,Efectivo
+TXN-00282,2026-05-10,Tarija,Otros,Webcam HD,1,455.83,455.83,Efectivo
+TXN-00286,2026-01-11,Santa Cruz,Wearables,Smartwatch,1,1686.57,1686.57,Efectivo
+TXN-00019,2026-05-01,La Paz,Audio,Parlante Bluetooth,4,376.93,1507.72,Efectivo
+TXN-00212,2026-04-11,La Paz,Celulares,Smartphone Xiaomi Redmi,1,1782.42,1782.42,Efectivo
+TXN-00207,2026-02-13,Santa Cruz,Wearables,Smartwatch,1,2080.55,2080.55,Transferencia
+TXN-00053,2026-01-25,El Alto,Wearables,Smartwatch,1,1348.08,1348.08,QR
+TXN-00010,2026-03-25,El Alto,Audio,Audífonos Inalámbricos,1,595.26,595.26,Transferencia
+TXN-00335,2026-03-24,Santa Cruz,Accesorios,Teclado Mecánico,2,745.6,1491.2,Tarjeta
+TXN-00382,2026-02-21,La Paz,Accesorios,Funda Protectora,1,96.45,96.45,Tarjeta
+TXN-00255,2026-01-16,Santa Cruz,Otros,Tablet 10,1,2751.8,2751.8,Transf.
+TXN-00061,2026-04-11,Sucre,Celulares,Smartphone Xiaomi Redmi,1,1652.22,1652.22,Efectivo
+TXN-00162,2026-03-13,Santa Cruz,Wearables,Smartwatch,1,2055.03,2055.03,QR
+TXN-00229,2026-03-21,Santa Cruz,Audio,Audífonos Inalámbricos,2,684.64,1369.28,QR
+TXN-00256,2026-01-05,Sucre,Accesorios,Mouse Gamer,1,245.72,245.72,QR
+TXN-00439,2026-03-21,Tarija,Audio,Parlante Bluetooth,1,332.63,332.63,QR
+TXN-00046,2026-05-18,Santa Cruz,Accesorios,Teclado Mecánico,4,420.63,1682.52,Efectivo
